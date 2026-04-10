@@ -1,0 +1,36 @@
+# Data
+input.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model saves
+*.pkl
+*.npy
+*.npz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log

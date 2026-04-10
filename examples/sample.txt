@@ -1,0 +1,41 @@
+MINI-GPT GENERATED TEXT SAMPLES
+Trained on Shakespeare | 211K Parameters
+
+Loss: 4.21 -> 1.64 (5000 steps with Adam)
+
+
+Prompt: 'ROMEO:'
+ROMEO:
+O cousins you the good made of this forgice
+And have of the the choopsing no gard for with him;
+Her so my patience, incive the man in your day
+Beat internaintrent to rigar to a too the lad!
+
+
+Prompt: 'JULIET:'
+JULIET:
+Whom! which the present in Son:
+A stranisher, napper as the is that offence thy wast thought!
+
+EDWARINUS:
+Nor Citites man.
+
+DUKE VINCENTIO:
+Retlaw, lord, faither, my their to it.
+
+
+Prompt: 'First Citizen:'
+First Citizen:
+Sit fair it water her store speak thy lives.
+
+JOHNCAS:
+Thou fort more son to honour!
+Say Clare he stake him father him him,
+What how seeme of meat the give the should consul.
+
+
+Prompt: 'To be or not'
+To be or not for the will in to reverid upon, it with tate
+And mistresseremingen han your offence,
+And beath to many, I chant consined to our brother
+And the to thine be to die that wate speaks.
